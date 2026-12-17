@@ -29,5 +29,12 @@
   "requires": {
     "tiger": ">=1.75.0",
     "php": ">=8.1"
+  },
+  "review": {
+    "status": "accepted",
+    "reviewed_ref": "v1.0.0",
+    "reviewed_at": "2026-12-17",
+    "reviewer": "webtigers",
+    "notes": "First-party WebTigers module; valid manifest + TIGER.md; BSD-3-Clause; release v1.0.0 present; CI green (PHP 8.1/8.4 + JS); dev-verified (admin page rendered, shortcode + view helper in the booted app). Prints only an ek_/gk_ key on embed.sliderrevolution.com."
   }
 }
